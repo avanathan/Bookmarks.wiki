@@ -5,3 +5,4 @@ Blogs of tech champions in the industry
 1. [Todd Hoff]() - [High Scalability](http://highscalability.com/)
 1. [Ilya Grigorik]() - [igvita](https://www.igvita.com)
 1. [Brendan Gregg](http://www.brendangregg.com/)
+1. [Mahmoud Anouti](https://mahmoudanouti.wordpress.com/)

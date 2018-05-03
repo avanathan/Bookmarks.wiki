@@ -19,5 +19,3 @@
 
 1. [Startup school](https://www.startupschool.org/)
 1. [Amazon Architecture](https://aws.amazon.com/blogs/architecture/)
-1. [All things Distributed](http://www.allthingsdistributed.com/)
-1. [High Scalability](http://highscalability.com/)

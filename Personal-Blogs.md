@@ -6,3 +6,4 @@ Blogs of tech champions in the industry
 1. [Ilya Grigorik]() - [igvita](https://www.igvita.com)
 1. [Brendan Gregg](http://www.brendangregg.com/)
 1. [Mahmoud Anouti](https://mahmoudanouti.wordpress.com/)
+1. [Nick Craver](https://nickcraver.com/blog/)

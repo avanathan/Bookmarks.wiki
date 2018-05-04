@@ -17,6 +17,7 @@
 1. [Slack](https://slack.engineering/)
 1. [Stackoverflow](https://stackoverflow.blog/engineering/)
 1. [Stripe](https://stripe.com/blog/engineering)
+1. [Uber](https://eng.uber.com/)
 
 ## Others
 

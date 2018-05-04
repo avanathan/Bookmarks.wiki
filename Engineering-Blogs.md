@@ -16,6 +16,7 @@
 1. [Twilio](https://www.twilio.com/engineering/)
 1. [Slack](https://slack.engineering/)
 1. [Stackoverflow](https://stackoverflow.blog/engineering/)
+1. [Stripe](https://stripe.com/blog/engineering)
 
 ## Others
 

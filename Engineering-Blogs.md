@@ -14,6 +14,8 @@
 1. [Quora](https://engineering.quora.com/)
 1. [AirBnB](http://nerds.airbnb.com/)
 1. [Twilio](https://www.twilio.com/engineering/)
+1. [Slack](https://slack.engineering/)
+1. [Stackoverflow](https://stackoverflow.blog/engineering/)
 
 ## Others
 

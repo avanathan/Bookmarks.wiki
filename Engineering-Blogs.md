@@ -11,6 +11,7 @@
 1. [Instagram](https://engineering.instagram.com/)
 1. [LinkedIn](https://engineering.linkedin.com/blog)
 1. [Lyft](https://eng.lyft.com/)
+1. [Medium](https://medium.engineering/)
 1. [Netflix](https://medium.com/netflix-techblog)
 1. [Pinterest](https://engineering.pinterest.com/)
 1. [Quora](https://engineering.quora.com/)

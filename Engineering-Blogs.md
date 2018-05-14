@@ -22,6 +22,7 @@
 1. [Twilio](https://www.twilio.com/engineering/)
 1. [Twitter](http://engineering.twitter.com/)
 1. [Uber](https://eng.uber.com/)
+1. [Vimeo](https://medium.com/vimeo-engineering-blog)
 1. [youtube](https://youtube-eng.googleblog.com/)
 1. [Zappos](https://medium.com/zappos-engineering)
 

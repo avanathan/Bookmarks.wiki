@@ -1,7 +1,6 @@
-# Engineering Blogs
+# Curated List of Engineering Blogs
 
 ## Companies
-
 1. [AirBnB](http://nerds.airbnb.com/)
 1. [aws](https://aws.amazon.com/blogs/aws/)
 1. [eBay](https://www.ebayinc.com/stories/blogs/tech/)
@@ -14,6 +13,7 @@
 1. [Lyft](https://eng.lyft.com/)
 1. [Medium](https://medium.engineering/)
 1. [Netflix](https://medium.com/netflix-techblog)
+1. [Paypal](https://www.paypal-engineering.com/)
 1. [Pinterest](https://engineering.pinterest.com/)
 1. [Quora](https://engineering.quora.com/)
 1. [Reddit](https://redditblog.com/topic/technology/)
@@ -34,7 +34,9 @@
 1. [Zynga](https://www.zynga.com/blogs/engineering)
 
 ## Others
-
 1. [Startup school](https://www.startupschool.org/)
 1. [Amazon Architecture](https://aws.amazon.com/blogs/architecture/)
 1. [OverOps](http://resources.overops.com/?resource=from-the-blog)
+
+## More
+1. [More Engineering Blogs](https://github.com/kilimchoi/engineering-blogs)

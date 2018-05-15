@@ -5,3 +5,4 @@
 1. [Hackernoon](https://www.freecodecamp.org)
 1. [Hackernews](https://news.ycombinator.com)
 1. [Lobsters](https://lobste.rs/)
+1. [Reddit Programming](https://www.reddit.com/r/programming/)

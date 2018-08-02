@@ -7,3 +7,4 @@ Blogs of tech champions in the industry
 1. [Brendan Gregg](http://www.brendangregg.com/)
 1. [Mahmoud Anouti](https://mahmoudanouti.wordpress.com/)
 1. [Nick Craver](https://nickcraver.com/blog/)
+1. [Chris Wellons](https://nullprogram.com/index/)

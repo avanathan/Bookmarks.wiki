@@ -1,7 +1,6 @@
 Welcome to the Bookmarks wiki!
 
 1. [About Startups](https://github.com/avanathan/Bookmarks/wiki/About-Startups)
-1. [Bookmarks](https://github.com/avanathan/Bookmarks/wiki/Bookmarks)
 1. [Books](https://github.com/avanathan/Bookmarks/wiki/Books)
 1. [Conferences](https://github.com/avanathan/Bookmarks/wiki/Conferences)
 1. [Education Sites](https://github.com/avanathan/Bookmarks/wiki/Education-Sites)

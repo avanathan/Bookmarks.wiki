@@ -13,6 +13,7 @@
 1. [Lyft](https://eng.lyft.com/)
 1. [Medium](https://medium.engineering/)
 1. [Netflix](https://medium.com/netflix-techblog)
+1. [Nextdoor](https://engblog.nextdoor.com/)
 1. [Paypal](https://www.paypal-engineering.com/)
 1. [Pinterest](https://engineering.pinterest.com/)
 1. [Quora](https://engineering.quora.com/)

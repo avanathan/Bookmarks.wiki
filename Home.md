@@ -7,4 +7,5 @@ Welcome to the Bookmarks wiki!
 1. [Engineering Blogs](https://github.com/avanathan/Bookmarks/wiki/Engineering-Blogs)
 1. [News Feed](https://github.com/avanathan/Bookmarks/wiki/News-Feed)
 1. [Personal Blogs](https://github.com/avanathan/Bookmarks/wiki/Personal-Blogs)
+1. [Technical Articles](https://github.com/avanathan/Bookmarks/wiki/Technical-Articles)
 1. [Videos](https://github.com/avanathan/Bookmarks/wiki/Videos)

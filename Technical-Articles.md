@@ -1,0 +1,1 @@
+1. [JVM Internals](http://blog.jamesdbloom.com/JVMInternals.html)

@@ -3,6 +3,7 @@
 1. [Chan Zuckerberg](https://chanzuckerberg.com/)
 1. [Build Something Awesome](https://medium.com/swlh)
 1. [Startup Grind](https://medium.com/startup-grind)
+1. [Atrium](https://www.atrium.co/blog/)
 
 ## Pod Casts
 

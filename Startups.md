@@ -12,3 +12,6 @@
 1. [The Top Entrepreneurs](https://open.spotify.com/embed/show/3AA9buFn8oxJf8WSDOUks5)
 1. [This Week in Startups](https://open.spotify.com/embed/show/6ULQ0ewYf5zmsDgBchlkr9)
 1. [How to Build a Rocketship](https://open.spotify.com/embed/show/2cUMoEwp9aggSe7M8ovo6X)
+
+## Blogs
+1. [Starter Story](https://starterstory.com/blog)

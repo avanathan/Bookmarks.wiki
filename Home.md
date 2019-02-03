@@ -9,3 +9,4 @@ Welcome to the Bookmarks wiki!
 1. [Personal Blogs](https://github.com/avanathan/Bookmarks/wiki/Personal-Blogs)
 1. [Technical Articles](https://github.com/avanathan/Bookmarks/wiki/Technical-Articles)
 1. [Videos](https://github.com/avanathan/Bookmarks/wiki/Videos)
+1. [Experimental](https://github.com/avanathan/Bookmarks/wiki/Experimental)

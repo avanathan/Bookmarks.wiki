@@ -5,7 +5,11 @@
 1. [Startup Grind](https://medium.com/startup-grind)
 1. [Atrium](https://www.atrium.co/blog/)
 1. [Startup Playbook](https://playbook.samaltman.com/)
+
+## VCs
 1. [A16Z](https://a16z.com/)
+1. [ycombinator](https://www.ycombinator.com/)
+1. [Sequoia](https://www.sequoiacap.com/article/building-products-using-data/)
 
 ## Pod Casts
 

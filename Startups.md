@@ -5,7 +5,7 @@
 1. [Startup Grind](https://medium.com/startup-grind)
 1. [Atrium](https://www.atrium.co/blog/)
 1. [Startup Playbook](https://playbook.samaltman.com/)
-1. [A16Z](https://a16z.com/
+1. [A16Z](https://a16z.com/)
 
 ## Pod Casts
 

@@ -35,7 +35,6 @@
 1. [Zynga](https://www.zynga.com/blogs/engineering)
 
 ## Others
-1. [Startup school](https://www.startupschool.org/)
 1. [Amazon Architecture](https://aws.amazon.com/blogs/architecture/)
 1. [OverOps](http://resources.overops.com/?resource=from-the-blog)
 

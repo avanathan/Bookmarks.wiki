@@ -9,3 +9,4 @@ Blogs of tech champions in the industry
 1. [Nick Craver](https://nickcraver.com/blog/)
 1. [Chris Wellons - null program](https://nullprogram.com/index/)
 1. [Steve Blank](https://steveblank.com)
+1. [Tomasz Nurkiewicz](https://www.nurkiewicz.com/)

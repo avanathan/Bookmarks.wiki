@@ -36,7 +36,7 @@
 
 ## Others
 1. [Amazon Architecture](https://aws.amazon.com/blogs/architecture/)
-1. [OverOps](http://resources.overops.com/?resource=from-the-blog)
+1. [OverOps](https://blog.overops.com/)
 
 ## More
 1. [More Engineering Blogs](https://github.com/kilimchoi/engineering-blogs)

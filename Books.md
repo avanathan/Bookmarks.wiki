@@ -2,4 +2,5 @@
 1. [High Performance Browser Networking](https://hpbn.co)
 1. [Advanced Bash Scripting Guide](https://www.tldp.org/LDP/abs/html/abs-guide.html)
 1. [Structure And Interpretation of Computer Programs](http://sarabander.github.io/sicp/)
+1. [Introduction to Kubernetes](https://github.com/eon01/kubernetes-workshop)
 1. [Interview Book](https://yangshun.github.io/tech-interview-handbook)

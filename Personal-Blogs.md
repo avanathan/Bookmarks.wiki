@@ -11,3 +11,4 @@ Blogs of tech champions in the industry
 1. [Steve Blank](https://steveblank.com)
 1. [Tomasz Nurkiewicz](https://www.nurkiewicz.com/)
 1. [Marc Brooker (AWS)](http://brooker.co.za/blog/)
+1. [Morning Paper](https://blog.acolyer.org/)

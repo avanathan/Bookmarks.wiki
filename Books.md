@@ -4,3 +4,4 @@
 1. [Structure And Interpretation of Computer Programs](http://sarabander.github.io/sicp/)
 1. [Introduction to Kubernetes](https://github.com/eon01/kubernetes-workshop)
 1. [Interview Book](https://yangshun.github.io/tech-interview-handbook)
+1. [Spring Security: Authentication and Authorization In-Depth](https://www.marcobehler.com/guides/spring-security)

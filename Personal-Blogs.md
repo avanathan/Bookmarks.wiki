@@ -1,14 +1,15 @@
 # Personal Blogs
 Blogs of tech champions in the industry
 
-1. [Werner Vogels]() - [All Things Distributed](http://www.allthingsdistributed.com/)
-1. [Todd Hoff]() - [High Scalability](http://highscalability.com/)
-1. [Ilya Grigorik]() - [igvita](https://www.igvita.com)
-1. [Brendan Gregg](http://www.brendangregg.com/)
-1. [Mahmoud Anouti](https://mahmoudanouti.wordpress.com/)
-1. [Nick Craver](https://nickcraver.com/blog/)
-1. [Chris Wellons - null program](https://nullprogram.com/index/)
-1. [Steve Blank](https://steveblank.com)
-1. [Tomasz Nurkiewicz](https://www.nurkiewicz.com/)
-1. [Marc Brooker (AWS)](http://brooker.co.za/blog/)
-1. [Morning Paper](https://blog.acolyer.org/)
+1. [Brendan Gregg](http://www.brendangregg.com/) - Kernel and performance engineer at Netflix
+1. [Chris Wellons - null program](https://nullprogram.com/index/) - Writes about Go
+1. [Ilya Grigorik]() - [igvita](https://www.igvita.com) - Web performance engineer from Google, talks over HTTP
+1. [Mahmoud Anouti](https://mahmoudanouti.wordpress.com/) - A Java guy
+1. [Marc Brooker (AWS)](http://brooker.co.za/blog/) - Works for AWS on serverless products
+1. [Morning Paper](https://blog.acolyer.org/) - Tech Lobby discussion
+1. [Nick Craver](https://nickcraver.com/blog/) - From Stack Exchange
+1. [Patrick McKenzie](https://www.kalzumeus.com/) - Known for Product Engineering
+1. [Steve Blank](https://steveblank.com) - Startup Guy
+1. [Todd Hoff]() - [High Scalability](http://highscalability.com/) - High Scalability
+1. [Tomasz Nurkiewicz](https://www.nurkiewicz.com/) - Another Java guy
+1. [Werner Vogels]() - [All Things Distributed](http://www.allthingsdistributed.com/) - CTO of Amazon

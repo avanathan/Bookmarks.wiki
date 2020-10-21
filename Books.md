@@ -1,15 +1,4 @@
-1. [Google's Books on SRE](https://landing.google.com/sre/books/)
-1. [High Performance Browser Networking](https://hpbn.co)
-1. [Advanced Bash Scripting Guide](https://www.tldp.org/LDP/abs/html/abs-guide.html)
-1. [Structure And Interpretation of Computer Programs](http://sarabander.github.io/sicp/)
-1. [Introduction to Kubernetes](https://github.com/eon01/kubernetes-workshop)
-1. [Interview Book](https://yangshun.github.io/tech-interview-handbook)
-1. [Spring Security: Authentication and Authorization In-Depth](https://www.marcobehler.com/guides/spring-security)
-1. [Graduate Course in Cryptography](https://toc.cryptobook.us/)
-1. [Kafka Definitive Guide](https://www.confluent.io/wp-content/uploads/confluent-kafka-definitive-guide-complete.pdf)
-1. [Designing Event Driven Systems](https://www.confluent.io/wp-content/uploads/confluent-designing-event-driven-systems.pdf)
-
-
+## Computer Science
 <table>
 <tr>
 <td>
@@ -24,7 +13,27 @@
 <td>
 <a href="https://github.com/varunkashyapks/Books/raw/master/High-Performance-Browser-Networking-Ilya-Grigorik.pdf"><img src="https://images-na.ssl-images-amazon.com/images/I/51tSl2hh5UL._AC_SY400_.jpg" width="159" height="238"></a>
 </td>
+</tr>
+
+
+<tr>
+<td>
+<a href="https://tldp.org/LDP/abs/html/"><img src="https://images-na.ssl-images-amazon.com/images/I/71PzyMExbOL.jpg" width="159" height="238"></a>
+</td>
+
+<td>
+<a href="http://sarabander.github.io/sicp/"><img src="https://images-na.ssl-images-amazon.com/images/I/41RJ4IO1HRL._SX343_BO1,204,203,200_.jpg" width="159" height="238"></a>
+</td>
 
 
 </tr>
+
 </table>
+
+## More
+
+1. [Introduction to Kubernetes](https://github.com/eon01/kubernetes-workshop)
+1. [Interview Book](https://yangshun.github.io/tech-interview-handbook)
+1. [Spring Security: Authentication and Authorization In-Depth](https://www.marcobehler.com/guides/spring-security)
+1. [Graduate Course in Cryptography](https://toc.cryptobook.us/)
+

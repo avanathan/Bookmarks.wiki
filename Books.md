@@ -24,6 +24,9 @@
 <td>
 <a href="http://sarabander.github.io/sicp/"><img src="https://images-na.ssl-images-amazon.com/images/I/41RJ4IO1HRL._SX343_BO1,204,203,200_.jpg" width="159" height="238"></a>
 </td>
+<td>
+<a href="https://www.people.vcu.edu/~rhammack/BookOfProof/"><img src="https://www.people.vcu.edu/~rhammack/BookOfProof/Cover3BlueFront600.jpg" width="159" height="238"></a>
+</td>
 
 
 </tr>

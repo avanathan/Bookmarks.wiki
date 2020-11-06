@@ -1,5 +1,6 @@
 # Education
 
 1. [MIT Opencourseware](https://ocw.mit.edu/index.htm)
+   - [Sessions on Fin Tech](https://www.youtube.com/playlist?list=PLUl4u3cNGP61Q_RVDn6srWbLV_zFnd9n0)
 1. [Berkeley free courses](https://www.edx.org/school/uc-berkeleyx)
 1. [Free online courses](https://www.edx.org/)

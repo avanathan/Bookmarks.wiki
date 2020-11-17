@@ -12,7 +12,7 @@
 1. [ycombinator](https://www.ycombinator.com/)
 1. [Sequoia](https://www.sequoiacap.com/article/building-products-using-data/)
 
-## Pod Casts
+## Podcasts
 
 1. [How I built This](https://open.spotify.com/embed/show/6E709HRH7XaiZrMfgtNCun)
 1. [Startup](https://open.spotify.com/embed/show/5CnDmMUG0S5bSSw612fs8C)

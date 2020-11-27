@@ -1,1 +1,6 @@
-<iframe allow="autoplay *; encrypted-media *; fullscreen *" frameborder="0" height="450" style="width:100%;max-width:660px;overflow:hidden;background:transparent;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.podcasts.apple.com/us/podcast/this-week-in-startups-audio/id315114957"></iframe>
+<table>
+<tr>
+<td><a href="https://podcasts.apple.com/us/podcast/this-week-in-startups-audio/id315114957"><img src="https://is4-ssl.mzstatic.com/image/thumb/Podcasts123/v4/18/0b/cb/180bcb70-ffe2-ff83-9722-571967f0c2c7/mza_7316559401739754274.png/268x0w.png"/></a>
+</td>
+</tr>
+</table>

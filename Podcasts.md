@@ -2,12 +2,13 @@
 <tr>
 <td><a href="https://podcasts.apple.com/us/podcast/this-week-in-startups-audio/id315114957"><img src="https://is4-ssl.mzstatic.com/image/thumb/Podcasts123/v4/18/0b/cb/180bcb70-ffe2-ff83-9722-571967f0c2c7/mza_7316559401739754274.png/268x0w.png"></a>
 </td>
-<td><a href="https://podcasts.apple.com/us/podcast/how-i-built-this-with-guy-raz/id1150510297"><img src="https://is5-ssl.mzstatic.com/image/thumb/Podcasts123/v4/70/2f/7f/702f7f22-05b7-b59d-0140-f012eec51c45/mza_14017039628245643019.jpg/268x0w.jpg"></a>
-</td>
 <td><a href="https://podcasts.apple.com/us/podcast/masters-of-scale-with-reid-hoffman/id1227971746"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5d/aa/33/5daa33dc-ec10-97f9-4369-039adc0fc4bf/mza_5052389826919565333.jpeg/268x0w.jpg"></a>
 </td>
 <td><a href="https://podcasts.apple.com/us/podcast/corecursive-coding-stories/id1330329512"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts114/v4/d1/68/fa/d168faa0-54ad-137d-c936-b728cdb61a06/mza_6770579440872689479.png/268x0w.png"></a>
 </td>
+<td><a href="https://podcasts.apple.com/us/podcast/entrepreneur-stories-4-inspiration/id1287225837"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts114/v4/7d/d7/be/7dd7be6f-594b-a380-7f79-46a32940acec/mza_9553877346675130797.jpg/268x0w.jpg"></a>
+</td>
+
 </tr>
 <tr>
 <td><a href="https://podcasts.apple.com/us/podcast/coaching-for-leaders/id458827716"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/32/d9/a0/32d9a026-4ed9-0e06-9bad-60885a2d932e/mza_17151654677916880032.png/268x0w.png"></a>
@@ -23,6 +24,8 @@
 <td><a href="https://podcasts.apple.com/us/podcast/the-startup-chat-with-steli-and-hiten/id997616345"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts123/v4/eb/9d/ed/eb9ded3f-1db3-356f-07fc-cfbc29489f7a/mza_1499028990805648934.jpeg/268x0w.jpg"></a>
 </td>
 <td><a href="https://podcasts.apple.com/us/podcast/entrepreneurs-on-fire-business-podcast/id564001633"><img src="https://is2-ssl.mzstatic.com/image/thumb/Podcasts124/v4/45/8a/d2/458ad235-9ce4-db55-41c4-2f17f30f3014/mza_2063489447206115172.jpg/268x0w.jpg"></a>
+</td>
+<td><a href="https://podcasts.apple.com/us/podcast/how-i-built-this-with-guy-raz/id1150510297"><img src="https://is5-ssl.mzstatic.com/image/thumb/Podcasts123/v4/70/2f/7f/702f7f22-05b7-b59d-0140-f012eec51c45/mza_14017039628245643019.jpg/268x0w.jpg"></a>
 </td>
 
 

@@ -6,6 +6,14 @@
 </td>
 <td><a href="https://podcasts.apple.com/us/podcast/masters-of-scale-with-reid-hoffman/id1227971746"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5d/aa/33/5daa33dc-ec10-97f9-4369-039adc0fc4bf/mza_5052389826919565333.jpeg/268x0w.jpg"></a>
 </td>
-
 </tr>
+<tr>
+<td><a href="https://podcasts.apple.com/us/podcast/corecursive-coding-stories/id1330329512"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts114/v4/d1/68/fa/d168faa0-54ad-137d-c936-b728cdb61a06/mza_6770579440872689479.png/268x0w.png"></a>
+</td>
+<td><a href="https://podcasts.apple.com/us/podcast/coaching-for-leaders/id458827716"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/32/d9/a0/32d9a026-4ed9-0e06-9bad-60885a2d932e/mza_17151654677916880032.png/268x0w.png"></a>
+</td>
+<td><a href="https://podcasts.apple.com/us/podcast/think-fast-talk-smart-communication-techniques/id1494989268"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/63/1b/38/631b38fb-b05e-c332-dcc6-8da36c161700/mza_3913733279034153886.jpeg/268x0w.jpg"></a>
+</td>
+</tr>
+
 </table>

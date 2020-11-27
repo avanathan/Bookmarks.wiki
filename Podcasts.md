@@ -15,5 +15,8 @@
 <td><a href="https://podcasts.apple.com/us/podcast/think-fast-talk-smart-communication-techniques/id1494989268"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/63/1b/38/631b38fb-b05e-c332-dcc6-8da36c161700/mza_3913733279034153886.jpeg/268x0w.jpg"></a>
 </td>
 </tr>
-
+<tr>
+<td><a href="https://podcasts.apple.com/us/podcast/rocketship-fm/id808014240"><img src="https://is4-ssl.mzstatic.com/image/thumb/Podcasts113/v4/5c/19/94/5c1994d6-c078-bb82-794d-141b34fc69ad/mza_1716301232989165758.jpg/268x0w.jpg"></a>
+</td>
+</tr>
 </table>

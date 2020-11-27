@@ -22,7 +22,7 @@
 <tr>
 <td><a href="https://podcasts.apple.com/us/podcast/the-startup-chat-with-steli-and-hiten/id997616345"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts123/v4/eb/9d/ed/eb9ded3f-1db3-356f-07fc-cfbc29489f7a/mza_1499028990805648934.jpeg/268x0w.jpg"></a>
 </td>
-<td><a href="https://podcasts.apple.com/us/podcast/entrepreneurs-on-fire-business-podcast/id564001633"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts123/v4/eb/9d/ed/eb9ded3f-1db3-356f-07fc-cfbc29489f7a/mza_1499028990805648934.jpeg/268x0w.jpg"></a>
+<td><a href="https://podcasts.apple.com/us/podcast/entrepreneurs-on-fire-business-podcast/id564001633"><img src="https://is2-ssl.mzstatic.com/image/thumb/Podcasts124/v4/45/8a/d2/458ad235-9ce4-db55-41c4-2f17f30f3014/mza_2063489447206115172.jpg/268x0w.jpg"></a>
 </td>
 
 

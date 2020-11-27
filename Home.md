@@ -9,6 +9,7 @@ Welcome to the Bookmarks wiki!
 1. [Not So Technical](https://github.com/avanathan/Bookmarks/wiki/Not-So-Technical)
 1. [Product Management](https://github.com/avanathan/Bookmarks/wiki/Product-Management)
 1. [Personal Blogs](https://github.com/avanathan/Bookmarks/wiki/Personal-Blogs)
+1. [Podcasts](https://github.com/avanathan/Bookmarks/wiki/Podcasts)
 1. [Random Stuff](https://github.com/avanathan/Bookmarks/wiki/Random-Stuff)
 1. [Spring Framework](https://github.com/avanathan/Bookmarks/wiki/Spring-Framework)
 1. [Startups](https://github.com/avanathan/Bookmarks/wiki/Startups)

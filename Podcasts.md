@@ -18,5 +18,10 @@
 <tr>
 <td><a href="https://podcasts.apple.com/us/podcast/rocketship-fm/id808014240"><img src="https://is4-ssl.mzstatic.com/image/thumb/Podcasts113/v4/5c/19/94/5c1994d6-c078-bb82-794d-141b34fc69ad/mza_1716301232989165758.jpg/268x0w.jpg"></a>
 </td>
+<td><a href="https://podcasts.apple.com/us/podcast/saas-podcast-saas-startups-growth-hacking-entrepreneurship/id916927819"><img src="https://is4-ssl.mzstatic.com/image/thumb/Podcasts114/v4/3d/9c/51/3d9c5154-fcc6-c894-8ef9-5dd7f39dd951/mza_8044813534112075426.png/268x0w.png"></a>
+</td>
+<td><a href="https://podcasts.apple.com/us/podcast/the-startup-chat-with-steli-and-hiten/id997616345"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts123/v4/eb/9d/ed/eb9ded3f-1db3-356f-07fc-cfbc29489f7a/mza_1499028990805648934.jpeg/268x0w.jpg"></a>
+</td>
+
 </tr>
 </table>

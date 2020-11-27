@@ -11,15 +11,6 @@
 1. [ycombinator](https://www.ycombinator.com/)
 1. [Sequoia](https://www.sequoiacap.com/article/building-products-using-data/)
 
-## Podcasts
-
-1. [How I built This](https://open.spotify.com/embed/show/6E709HRH7XaiZrMfgtNCun)
-1. [Startup](https://open.spotify.com/embed/show/5CnDmMUG0S5bSSw612fs8C)
-1. [The Top Entrepreneurs](https://open.spotify.com/embed/show/3AA9buFn8oxJf8WSDOUks5)
-1. [This Week in Startups](https://open.spotify.com/embed/show/6ULQ0ewYf5zmsDgBchlkr9)
-1. [How to Build a Rocketship](https://open.spotify.com/embed/show/2cUMoEwp9aggSe7M8ovo6X)
-1. [Masters of Scale](https://open.spotify.com/embed/show/1bJRgaFZHuzifad4IAApFR)
-
 ## Blogs
 1. [Starter Story](https://starterstory.com/blog)
 1. [First Round](https://firstround.com/)

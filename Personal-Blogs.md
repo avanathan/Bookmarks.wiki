@@ -16,3 +16,4 @@ Blogs of tech champions in the industry
 
 ## Others
 1. [CATonMat](https://catonmat.net/summary-of-mit-introduction-to-algorithms) 
+1. [How to get hired? Coding Interview University](https://github.com/jwasham/coding-interview-university)

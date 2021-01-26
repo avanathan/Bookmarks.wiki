@@ -42,4 +42,5 @@
 1. [Spring Security: Authentication and Authorization In-Depth](https://www.marcobehler.com/guides/spring-security)
 1. [Graduate Course in Cryptography](https://toc.cryptobook.us/)
 1. [System Design Primer](https://github.com/donnemartin/system-design-primer)
+1. [System Design Interview](https://github.com/checkcheckzz/system-design-interview)
 

@@ -34,5 +34,8 @@
 <tr>
 <td><a href="https://podcasts.apple.com/us/podcast/indie-hackers/id1206165808"><img src="https://is2-ssl.mzstatic.com/image/thumb/Podcasts113/v4/02/d0/c7/02d0c724-bbd0-42ff-1096-76943633888e/mza_2030424167570228260.jpg/268x0w.jpg"></a>
 </td>
+<td><a href="https://podcasts.apple.com/us/podcast/the-official-saastr-podcast-saas-founders-investors/id1089973241"><img src="https://is4-ssl.mzstatic.com/image/thumb/Podcasts124/v4/af/be/8d/afbe8de7-9638-1e1d-c39d-229eb83a415d/mza_11252930778968810597.png/268x0w.png"></a>
+</td>
+
 </tr>
 </table>

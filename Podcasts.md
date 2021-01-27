@@ -1,4 +1,4 @@
-## These are some of the best Podcasts that I follow from Engineering & Startup world. 
+## Best Podcasts that I follow from Engineering & Startup world. 
 
 <table>
 <tr>

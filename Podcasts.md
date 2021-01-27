@@ -36,6 +36,10 @@
 </td>
 <td><a href="https://podcasts.apple.com/us/podcast/the-official-saastr-podcast-saas-founders-investors/id1089973241"><img src="https://is4-ssl.mzstatic.com/image/thumb/Podcasts124/v4/af/be/8d/afbe8de7-9638-1e1d-c39d-229eb83a415d/mza_11252930778968810597.png/268x0w.png"></a>
 </td>
+<td><a href="https://podcasts.apple.com/us/podcast/the-changelog-software-dev-open-source/id341623264"><img src="https://is5-ssl.mzstatic.com/image/thumb/Podcasts123/v4/b5/b1/43/b5b14333-7cbe-123d-c444-0204e5d08102/mza_311421542997449775.png/268x0w.png"></a>
+</td>
+
+
 
 </tr>
 </table>

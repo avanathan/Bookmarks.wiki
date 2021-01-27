@@ -29,9 +29,10 @@
 </td>
 <td><a href="https://podcasts.apple.com/us/podcast/startup-grind/id880221919"><img src="https://is3-ssl.mzstatic.com/image/thumb/Podcasts114/v4/a4/0f/f1/a40ff108-db87-03a0-8c04-3aafe221492a/mza_14137038163578138467.jpg/268x0w.jpg"></a>
 </td>
+</tr>
 
-
-
-
+<tr>
+<td><a href="https://podcasts.apple.com/us/podcast/indie-hackers/id1206165808"><img src="https://is2-ssl.mzstatic.com/image/thumb/Podcasts113/v4/02/d0/c7/02d0c724-bbd0-42ff-1096-76943633888e/mza_2030424167570228260.jpg/268x0w.jpg"></a>
+</td>
 </tr>
 </table>

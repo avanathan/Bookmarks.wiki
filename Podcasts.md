@@ -38,6 +38,9 @@
 </td>
 <td><a href="https://podcasts.apple.com/us/podcast/the-changelog-software-dev-open-source/id341623264"><img src="https://is5-ssl.mzstatic.com/image/thumb/Podcasts123/v4/b5/b1/43/b5b14333-7cbe-123d-c444-0204e5d08102/mza_311421542997449775.png/268x0w.png"></a>
 </td>
+<td><a href="https://podcasts.apple.com/us/podcast/the-tim-ferriss-show/id863897795"><img src="https://is4-ssl.mzstatic.com/image/thumb/Podcasts124/v4/83/30/84/833084cc-231f-a009-3bf0-bf16c9c9dbc6/mza_2916204021476863110.jpeg/268x0w.jpg"></a>
+</td>
+
 
 
 

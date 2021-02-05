@@ -8,6 +8,10 @@
 <a href="https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882"><img src="https://images-na.ssl-images-amazon.com/images/I/41yafGMO+rL._SX376_BO1,204,203,200_.jpg" width="159" height="238"></a>
 </td>
 
+<td>
+<a href="https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/0988262592"><img src="https://images-na.ssl-images-amazon.com/images/I/51Eie0TeStL._SX333_BO1,204,203,200_.jpg" width="159" height="238"></a>
+</td>
+
 </tr>
 </table>
 

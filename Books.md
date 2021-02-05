@@ -1,3 +1,12 @@
+## Software Engineering
+<table>
+<tr>
+<td>
+<a href="https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959"><img src="https://images-na.ssl-images-amazon.com/images/I/51U7pYWTaML._SX334_BO1,204,203,200_.jpg" width="159" height="238"></a>
+</td>
+</tr>
+</table>
+
 ## Computer Science
 <table>
 <tr>

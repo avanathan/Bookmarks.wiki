@@ -44,6 +44,9 @@
 <td>
 <a href="https://www.people.vcu.edu/~rhammack/BookOfProof/"><img src="https://www.people.vcu.edu/~rhammack/BookOfProof/Cover3BlueFront600.jpg" width="159" height="238"></a>
 </td>
+<td>
+<a href="http://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf"><img src="http://jeffe.cs.illinois.edu/teaching/algorithms/FrontCover.png" width="159" height="238"></a>
+</td>
 
 
 </tr>

@@ -1,3 +1,5 @@
+Some of the books are in Amazon. Those books, you could find them in public libraries too. Some are online books that you could make use of immediately.
+
 ## Software Engineering
 <table>
 <tr>

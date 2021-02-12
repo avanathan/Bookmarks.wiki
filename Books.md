@@ -54,6 +54,10 @@
 <td>
 <a href="https://beej.us/guide/bgnet/html/"><img src="https://images-na.ssl-images-amazon.com/images/I/41cPDsNa0dL._SX404_BO1,204,203,200_.jpg" width="159" height="238"></a>
 </td>
+<td>
+<a href="https://book.systemsapproach.org/"><img src="https://images-na.ssl-images-amazon.com/images/I/5139UsCTBeL._SX403_BO1,204,203,200_.jpg" width="159" height="238" alt="Computer Networks: A Systems Approach (6th Edition)"></a>
+</td>
+
 </tr>
 
 </table>

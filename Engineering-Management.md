@@ -2,3 +2,4 @@
 1. [Google's Talks](https://talksat.withgoogle.com/)
 1. [GitLab's guide to remote working](https://about.gitlab.com/company/culture/all-remote/guide/)
 1. [Manager's Playbook](https://github.com/ksindi/managers-playbook)
+1. [Company Culture](https://twitter.com/DanRose999/status/1378393528531738632)

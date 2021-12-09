@@ -59,6 +59,9 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 <td>
 <a href="https://book.systemsapproach.org/" title="Computer Networks: A Systems Approach (6th Edition)"><img src="https://images-na.ssl-images-amazon.com/images/I/5139UsCTBeL._SX403_BO1,204,203,200_.jpg" width="159" height="238" ></a>
 </td>
+<td>
+<a href="http://infolab.stanford.edu/~ullman/focs.html" title="Foundations of Computer Science"><img src="http://infolab.stanford.edu/~ullman/gifs/focs.gif" width="159" height="238" ></a>
+</td>
 
 </tr>
 

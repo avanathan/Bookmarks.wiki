@@ -1,6 +1,6 @@
 Some of the books are in Amazon. Those books, you could find them in public libraries too. Some are online books that you could make use of immediately.
 
-## Software Engineering
+## Software Engineering & Leadership
 <table>
 <tr>
 <td>
@@ -12,6 +12,9 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 
 <td>
 <a href="https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/0988262592"><img src="https://images-na.ssl-images-amazon.com/images/I/51Eie0TeStL._SX333_BO1,204,203,200_.jpg" width="159" height="238"></a>
+</td>
+<td>
+<a href="https://www.amazon.com/Good-Great-Some-Companies-Others/dp/0066620996"><img src="https://images-na.ssl-images-amazon.com/images/I/41FNZJgQbLL._SX333_BO1,204,203,200_.jpg" width="159" height="238"></a>
 </td>
 
 </tr>

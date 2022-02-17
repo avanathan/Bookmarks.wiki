@@ -77,4 +77,5 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 1. [Graduate Course in Cryptography](https://toc.cryptobook.us/)
 1. [System Design Primer](https://github.com/donnemartin/system-design-primer)
 1. [System Design Interview](https://github.com/checkcheckzz/system-design-interview)
+1. [Algorithms for Modern Hardware](https://en.algorithmica.org/hpc/)
 

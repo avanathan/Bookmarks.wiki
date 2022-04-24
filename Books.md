@@ -65,12 +65,34 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 <td>
 <a href="http://infolab.stanford.edu/~ullman/focs.html" title="Foundations of Computer Science"><img src="http://infolab.stanford.edu/~ullman/gifs/focs.gif" width="159" height="238" ></a>
 </td>
+</tr>
+
+</table>
+
+## Software Engineering Interviews
+### Coding
+<table>
+<tr>
+<td>
+<a href="https://www.amazon.com/Cracking-Coding-Interview-Programming-Questions/dp/0984782850" title="Cracking the Coding Interview: 189 Programming Questions and Solutions"><img src="https://images-na.ssl-images-amazon.com/images/I/41oYsXjLvZL._SX348_BO1,204,203,200_.jpg" width="159" height="238" ></a>
+</td>
+</tr>
+</table>
+
+### System Design
+<table>
+<tr>
 <td>
 <a href="https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321" title="Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems"><img src="https://images-na.ssl-images-amazon.com/images/I/51ZSpMl1-LL._SX379_BO1,204,203,200_.jpg" width="159" height="238" ></a>
 </td>
+<td>
+<a href="https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF" title="System Design Interview – An insider's guide - Vol 1"><img src="https://images-na.ssl-images-amazon.com/images/I/312L17hmrOL._SX331_BO1,204,203,200_.jpg" width="159" height="238" ></a>
+</td>
+<td>
+<a href="https://www.amazon.com/System-Design-Interview-Insiders-Guide/dp/1736049119" title="System Design Interview – An insider's guide - Vol 2"><img src="https://images-na.ssl-images-amazon.com/images/I/31wqdTUjz2L._SY291_BO1,204,203,200_QL40_FMwebp_.jpg" width="159" height="238" ></a>
+</td>
 
 </tr>
-
 </table>
 
 ## More

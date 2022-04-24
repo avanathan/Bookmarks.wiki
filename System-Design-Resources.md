@@ -10,3 +10,4 @@ vectors and CRDTs, move into frameworks that simplify their use, this kind of op
 should become more wide-spread. However, unlike ACID transactions, this approach requires 
 more thoughtful deployment relative to past strategies, and the best solutions will depend 
 heavily on details about the service’s invariants and operations.
+1. [Overview of HTTP](https://blog.isquaredsoftware.com/2020/11/how-web-apps-work-http-server/)

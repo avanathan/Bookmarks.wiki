@@ -2,3 +2,4 @@
 1. CRDT
   - [CRDT Implementations](https://crdt.tech/implementations)
   - [A collection of resources on CRDT](https://github.com/alangibson/awesome-crdt)
+  - [How CRDT & Version Vectors have changed the rules for CAP Theorem](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed/)

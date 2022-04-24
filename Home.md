@@ -16,5 +16,5 @@ Welcome to the Bookmarks wiki!
 1. [Spring Framework](https://github.com/avanathan/Bookmarks/wiki/Spring-Framework)
 1. [Startups](https://github.com/avanathan/Bookmarks/wiki/Startups)
 1. [Technical Articles](https://github.com/avanathan/Bookmarks/wiki/Technical-Articles)
-1. [System Design Resources](#)
+1. [System Design Resources](https://github.com/avanathan/Bookmarks/wiki/System-Design-Resources)
 1. [Videos](https://github.com/avanathan/Bookmarks/wiki/Videos)

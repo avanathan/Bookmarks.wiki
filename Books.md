@@ -65,6 +65,9 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 <td>
 <a href="http://infolab.stanford.edu/~ullman/focs.html" title="Foundations of Computer Science"><img src="http://infolab.stanford.edu/~ullman/gifs/focs.gif" width="159" height="238" ></a>
 </td>
+<td>
+<a href="https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321" title="Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems"><img src="https://images-na.ssl-images-amazon.com/images/I/51ZSpMl1-LL._SX379_BO1,204,203,200_.jpg" width="159" height="238" ></a>
+</td>
 
 </tr>
 

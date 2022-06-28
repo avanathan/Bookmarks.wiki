@@ -9,6 +9,7 @@ Blogs of tech champions in the industry
 1. [Morning Paper](https://blog.acolyer.org/) - Tech Lobby discussion
 1. [Nick Craver](https://nickcraver.com/blog/) - From Stack Exchange
 1. [Patrick McKenzie](https://www.kalzumeus.com/) - Known for Product Engineering
+1. [Alex Guzey](https://guzey.com/)
 1. [Steve Blank](https://steveblank.com) - Startup Guy
 1. [Todd Hoff]() - [High Scalability](http://highscalability.com/) - High Scalability
 1. [Tomasz Nurkiewicz](https://www.nurkiewicz.com/) - Another Java guy

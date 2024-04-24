@@ -16,6 +16,7 @@ Blogs of tech champions in the industry
 1. [Werner Vogels]() - [All Things Distributed](http://www.allthingsdistributed.com/) - CTO of Amazon
 1. [Jacob Kaplan-Moss](https://jacobian.org/) - co-creator of Django
 1. [Paper Trail](https://www.the-paper-trail.org/) - On distributed systems
+1. [Marc Brooker](https://brooker.co.za/blog/)
 
 ## Others
 1. [CATonMat](https://catonmat.net/summary-of-mit-introduction-to-algorithms) 

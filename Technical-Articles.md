@@ -9,3 +9,4 @@
 1. [Certificate Pinning](https://littlemaninmyhead.wordpress.com/2020/06/08/understanding-certificate-pinning/)
 1. [HIPAA Compliance Developers Guide](https://github.com/truevault/hipaa-compliance-developers-guide)
 1. [WebRTC Nuts & Bolts](https://github.com/adalkiran/webrtc-nuts-and-bolts)
+1. [CAP Theorem](https://mwhittaker.github.io/blog/an_illustrated_proof_of_the_cap_theorem/)

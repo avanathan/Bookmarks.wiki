@@ -47,10 +47,12 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 <a href="http://sarabander.github.io/sicp/"><img src="https://images-na.ssl-images-amazon.com/images/I/41RJ4IO1HRL._SX343_BO1,204,203,200_.jpg" width="159" height="238"></a>
 </td>
 <td>
-<a href="https://richardhammack.github.io/BookOfProof/"><img src="https://www.people.vcu.edu/~rhammack/BookOfProof/Cover3BlueFront600.jpg" width="159" height="238"></a>
+<a href="https://richardhammack.github.io/BookOfProof/"><img src="https://richardhammack.github.io/BookOfProof/Cover3BlueFront600.jpg" width="159" height="238"></a>
 </td>
 <td>
-<a href="http://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf"><img src="https://richardhammack.github.io/BookOfProof/Cover3BlueFront600.jpg" width="159" height="238"></a>
+<a href="http://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf">
+<img src="http://jeffe.cs.illinois.edu/teaching/algorithms/FrontCover.png" width="159" height="238">
+</a>
 </td>
 
 

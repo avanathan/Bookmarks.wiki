@@ -13,3 +13,4 @@
 1. [CAP Theorem](https://mwhittaker.github.io/blog/an_illustrated_proof_of_the_cap_theorem/)
 ### After AI
 1. [Primer on MCP](https://www.polarsparc.com/xhtml/MCP.html)
+1. [OpenAI Cookbook](https://github.com/openai/openai-cookbook)

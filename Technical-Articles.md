@@ -1,3 +1,4 @@
+### Before AI
 1. [AirBNB Server Driven UI](https://www.infoq.com/news/2021/07/airbnb-server-driven-ui/)
 1. [JVM Internals](http://blog.jamesdbloom.com/JVMInternals.html)
 1. [Beginner's guide to GraphQL](https://medium.freecodecamp.org/a-beginners-guide-to-graphql-86f849ce1bec)
@@ -10,3 +11,5 @@
 1. [HIPAA Compliance Developers Guide](https://github.com/truevault/hipaa-compliance-developers-guide)
 1. [WebRTC Nuts & Bolts](https://github.com/adalkiran/webrtc-nuts-and-bolts)
 1. [CAP Theorem](https://mwhittaker.github.io/blog/an_illustrated_proof_of_the_cap_theorem/)
+### After AI
+* [Primer on MCP](https://www.polarsparc.com/xhtml/MCP.html)

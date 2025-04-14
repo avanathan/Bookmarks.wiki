@@ -110,4 +110,5 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 1. [Algorithms for Modern Hardware](https://en.algorithmica.org/hpc/)
 1. [Browser Engineering](https://browser.engineering/)
 1. [Book on Reinforcement Learning from Human Feedback](https://rlhfbook.com/)
+1. [Hacktical C](https://github.com/codr7/hacktical-c)
 

@@ -111,4 +111,5 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 1. [Browser Engineering](https://browser.engineering/)
 1. [Book on Reinforcement Learning from Human Feedback](https://rlhfbook.com/)
 1. [Hacktical C](https://github.com/codr7/hacktical-c)
+1. [A Practical Guide to building AI Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf)
 

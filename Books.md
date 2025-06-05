@@ -27,7 +27,7 @@ Some of the books are in Amazon. Those books, you could find them in public libr
 <a href="https://www.confluent.io/wp-content/uploads/confluent-designing-event-driven-systems.pdf"><img src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1523335721l/39793332._SY475_.jpg" width="159" height="238"></a>
 </td>
 <td>
-<a href="https://landing.google.com/sre/static/pdf/Building_Secure_and_Reliable_Systems.pdf"><img src="https://lh3.googleusercontent.com/LT6bojoAVgxJ0v-O8JUh_COekSilrLVEQcHCad9cZp9s0e1f6T4cy4VLzOt6D3j6UVQshLhnYiGBsIv6sx9RYwqUE5056WovceCTWLY" width="159" height="238"></a>
+<a href="https://archive.org/details/building_secure_and_reliable_systems"><img src="https://lh3.googleusercontent.com/LT6bojoAVgxJ0v-O8JUh_COekSilrLVEQcHCad9cZp9s0e1f6T4cy4VLzOt6D3j6UVQshLhnYiGBsIv6sx9RYwqUE5056WovceCTWLY" width="159" height="238"></a>
 </td>
 <td>
 <a href="https://www.confluent.io/wp-content/uploads/confluent-kafka-definitive-guide-complete.pdf"><img src="https://images-na.ssl-images-amazon.com/images/I/51TjsOumYGL._SY445_QL70_ML2_.jpg" width="159" height="238"></a>

@@ -45,6 +45,7 @@
 1. [Amazon Architecture](https://aws.amazon.com/blogs/architecture/)
 1. [OverOps](https://blog.overops.com/)
 1. [Changelog](https://changelog.com/)
+1. [BigData](https://bigdata.2minutestreaming.com/)
 
 ## More
 1. [More Engineering Blogs](https://github.com/kilimchoi/engineering-blogs)

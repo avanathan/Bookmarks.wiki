@@ -14,6 +14,7 @@ Blogs of tech champions in the industry
 1. [Todd Hoff]() - [High Scalability](http://highscalability.com/) - High Scalability
 1. [Tomasz Nurkiewicz](https://www.nurkiewicz.com/) - Another Java guy
 1. [Werner Vogels]() - [All Things Distributed](http://www.allthingsdistributed.com/) - CTO of Amazon
+    * [Building and operating a pretty big storage system](https://www.allthingsdistributed.com/2023/07/building-and-operating-a-pretty-big-storage-system.html)
 1. [Jacob Kaplan-Moss](https://jacobian.org/) - co-creator of Django
 1. [Paper Trail](https://www.the-paper-trail.org/) - On distributed systems
 1. [Marc Brooker](https://brooker.co.za/blog/)

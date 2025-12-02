@@ -6,3 +6,4 @@
 1. [Free online courses](https://www.edx.org/)
 1. [Mathematics - 3Blue1Brown channel on YouTube](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
 1. [Baeldung CS Fundamentals](https://www.baeldung.com/cs/)
+1. [Beej's Guides](https://beej.us/guide)

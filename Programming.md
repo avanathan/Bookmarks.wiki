@@ -1,0 +1,3 @@
+1. [Advent of Code](https://adventofcode.com/) - Advent of Code is an [Advent calendar](https://en.wikipedia.org/wiki/Advent_calendar) of small programming puzzles for a variety of skill levels
+1. [LeetCode](https://leetcode.com/) - Online coding learning platform // I enjoy solving it for fun rather than interviews (which I suck at anyways)
+1. [Neetcode](https://neetcode.io/) - Similar to LeetCode but a bit friendlier.

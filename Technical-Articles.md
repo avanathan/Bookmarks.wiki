@@ -5,6 +5,8 @@
 1. [Ultimate Guide to HTTP Cookies](https://blog.webf.zone/ultimate-guide-to-http-cookies-2aa3e083dbae)
 1. [AWS Well-Architected framework](https://wa.aws.amazon.com/index.html)
 1. [HTTP Security Headers](https://nullsweep.com/http-security-headers-a-complete-guide/) - A complete guide
+   * [HTTP Caching Explained](https://http.dev/caching)
+   * [HTTP caching, a refresher](https://danburzo.ro/http-caching-refresher/)
 1. [Readable Version of TLS 1.3](https://davidwong.fr/tls13/)
 1. [gRPC](https://platformlab.stanford.edu/Seminar%20Talks/gRPC.pdf)
 1. [Certificate Pinning](https://littlemaninmyhead.wordpress.com/2020/06/08/understanding-certificate-pinning/)

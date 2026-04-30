@@ -20,6 +20,7 @@ Blogs of tech champions in the industry
 1. [Marc Brooker](https://brooker.co.za/blog/)
 1. [Rachelbythebay](http://rachelbythebay.com/w/)
 1. [siliconimist](https://www.siliconimist.com/p/semiconductors-made-in-america)
+1. [[Daniel Lemire's blog](https://lemire.me/blog/)
 
 ## Others
 1. [CATonMat](https://catonmat.net/summary-of-mit-introduction-to-algorithms) 
